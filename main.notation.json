@@ -1,0 +1,342 @@
+{
+  "labels": {
+    "nt:Ds": [
+      "7",
+      "8",
+      "section*.16"
+    ],
+    "nt:G": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:KQ": [
+      "6",
+      "7",
+      "section*.14"
+    ],
+    "nt:KQs": [
+      "8",
+      "9",
+      "section*.18"
+    ],
+    "nt:Pi": [
+      "4",
+      "5",
+      "section*.11"
+    ],
+    "nt:Pis": [
+      "5",
+      "6",
+      "section*.13"
+    ],
+    "nt:Q": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "nt:QL": [
+      "3.1",
+      "4",
+      "section*.10"
+    ],
+    "nt:Stab": [
+      "10",
+      "11",
+      "section*.20"
+    ],
+    "nt:alg": [
+      "1",
+      "2",
+      "section*.3"
+    ],
+    "nt:box": [
+      "3",
+      "3",
+      "section*.8"
+    ],
+    "nt:collar": [
+      "3",
+      "3",
+      "section*.9"
+    ],
+    "nt:hy": [
+      "7",
+      "8",
+      "section*.15"
+    ],
+    "nt:model": [
+      "2",
+      "3",
+      "section*.7"
+    ],
+    "nt:open": [
+      "11",
+      "12",
+      "section*.21"
+    ],
+    "nt:orbit": [
+      "9",
+      "10",
+      "section*.19"
+    ],
+    "nt:pQ": [
+      "A",
+      "2",
+      "section*.4"
+    ],
+    "nt:site": [
+      "5",
+      "6",
+      "section*.12"
+    ],
+    "nt:theta": [
+      "7",
+      "8",
+      "section*.17"
+    ],
+    "sec:box": [
+      "3",
+      "3",
+      "section.3"
+    ],
+    "sec:energy": [
+      "4",
+      "5",
+      "section.4"
+    ],
+    "sec:excess": [
+      "5",
+      "6",
+      "section.5"
+    ],
+    "sec:exp": [
+      "10",
+      "10",
+      "section.10"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:open": [
+      "11",
+      "12",
+      "section.11"
+    ],
+    "sec:proofA": [
+      "8",
+      "9",
+      "section.8"
+    ],
+    "sec:proofB": [
+      "9",
+      "9",
+      "section.9"
+    ],
+    "sec:setting": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:siteS": [
+      "7",
+      "8",
+      "section.7"
+    ],
+    "sec:split": [
+      "6",
+      "7",
+      "section.6"
+    ]
+  },
+  "pdf": "d0fb0db425d969191e2c2dec46f0f3b0cf93aba184605887d8a1e77624cdba35",
+  "review": {
+    "items": {
+      "70:B_g": {
+        "reason": "Listed in the table row for: Intermediate boxes; their edges and outer vertices; projection away from the site; transports; configurations; sums of matrix entries; site operators; charge projection of the larger box",
+        "row": 33
+      },
+      "70:K_Q^s": {
+        "reason": "Listed in the table row for: Ground states of charge  Q ; components of   omega ",
+        "row": 17
+      },
+      "70:N_{h'}": {
+        "reason": "Listed in the table row for: Centralizer and conjugator for the total flux; gauge functions of the box; reference edge",
+        "row": 35
+      },
+      "70:N_{h(\\delta)}": {
+        "reason": "Listed in the table row for: Centralizer and conjugator for the total flux; gauge functions of the box; reference edge",
+        "row": 35
+      },
+      "70:T_{m-1}": {
+        "reason": "Listed in the table row for: Internal space and its matrices; a density matrix; the representation of a state, with its cyclic vector; constraints and charge of the box of size  m ",
+        "row": 34
+      },
+      "70:\\gamma^L_k": {
+        "reason": "Listed in the table row for: Objects of the larger box; boundary symmetries of the two boxes; a radial edge and its end; a boundary edge; the collar data of trivial holonomy",
+        "row": 30
+      },
+      "70:\\gamma^M_{k'}": {
+        "reason": "Listed in the table row for: Objects of the larger box; boundary symmetries of the two boxes; a radial edge and its end; a boundary edge; the collar data of trivial holonomy",
+        "row": 30
+      },
+      "70:\\gamma_l": {
+        "reason": "Listed in the table row for: Objects of the larger box; boundary symmetries of the two boxes; a radial edge and its end; a boundary edge; the collar data of trivial holonomy",
+        "row": 30
+      },
+      "70:\\lambda_e^{-1}": {
+        "reason": "Listed in the table row for: Intermediate boxes; their edges and outer vertices; projection away from the site; transports; configurations; sums of matrix entries; site operators; charge projection of the larger box",
+        "row": 33
+      },
+      "70:\\mu^{-1}": {
+        "reason": "Listed in the table row for: Vector in the range of the annulus projection; element of  N_h ; base point on the outer boundary; transport to it",
+        "row": 13
+      },
+      "70:\\sigma^{-1}": {
+        "reason": "Listed in the table row for: Configuration on the edges of the box; transport to a new base point (  sigma  is also a state in the proof of   )",
+        "row": 10
+      },
+      "70:\\tau_i^{-1}": {
+        "reason": "Listed in the table row for: Internal space and its matrices; a density matrix; the representation of a state, with its cyclic vector; constraints and charge of the box of size  m ",
+        "row": 34
+      },
+      "70:a^{-1}": {
+        "reason": "Listed in the table row for: Couplings of vertex and face terms; a Hopf algebra; the cubic lattice",
+        "row": 37
+      },
+      "70:k^{-1}": {
+        "reason": "Listed in the table row for: Objects of the larger box; boundary symmetries of the two boxes; a radial edge and its end; a boundary edge; the collar data of trivial holonomy",
+        "row": 30
+      },
+      "70:r_0^{-1}": {
+        "reason": "Listed in the table row for: Second character of the three-cycle centralizer; trivial representation",
+        "row": 36
+      },
+      "70:s_h^{-1}": {
+        "reason": "Listed in the table row for: Centralizer and conjugator for the total flux; gauge functions of the box; reference edge",
+        "row": 35
+      },
+      "70:target-row-10@nt:collar": {
+        "reason": "The linked passage introduces this row: Configuration on the edges of the box; transport to a new base point (  sigma  is also a state in the proof of   )",
+        "row": 10
+      },
+      "70:target-row-11@nt:QL": {
+        "reason": "The linked passage introduces this row: Charge projection of the box",
+        "row": 11
+      },
+      "70:target-row-13@nt:Pi": {
+        "reason": "The linked passage introduces this row: Vector in the range of the annulus projection; element of  N_h ; base point on the outer boundary; transport to it",
+        "row": 13
+      },
+      "70:target-row-14@nt:site": {
+        "reason": "The linked passage introduces this row: A site; subsets of it; projections, partial traces and their bound",
+        "row": 14
+      },
+      "70:target-row-15@nt:site": {
+        "reason": "The linked passage introduces this row: Vertices of the box outside  S ; vector built from the gauge orbit",
+        "row": 15
+      },
+      "70:target-row-16@nt:Pis": {
+        "reason": "The linked passage introduces this row: Projection on a violation set; test operators; matrix units",
+        "row": 16
+      },
+      "70:target-row-17@nt:KQ": {
+        "reason": "The linked passage introduces this row: Ground states of charge  Q ; components of   omega ",
+        "row": 17
+      },
+      "70:target-row-19@nt:hy": {
+        "reason": "The linked passage introduces this row: Restriction of   lambda  to a loop; transports inside and outside the box; loop holonomy; conjugating element",
+        "row": 19
+      },
+      "70:target-row-1@nt:G": {
+        "reason": "The linked passage introduces this row: Finite group and its centre",
+        "row": 1
+      },
+      "70:target-row-20@nt:Ds": {
+        "reason": "The linked passage introduces this row: Site algebra; compression",
+        "row": 20
+      },
+      "70:target-row-22@nt:KQs": {
+        "reason": "The linked passage introduces this row: States excited at the site; compression map; multiplicity space; auxiliary objects of the proof",
+        "row": 22
+      },
+      "70:target-row-23@nt:orbit": {
+        "reason": "The linked passage introduces this row: Pairs of fluxes with product   alpha ; reference edge and outer vertex; transports; holonomies around  f,g ; a face of states",
+        "row": 23
+      },
+      "70:target-row-24@nt:orbit": {
+        "reason": "The linked passage introduces this row: States of the finite boxes; their vectors; side of a box containing  f  and  g ",
+        "row": 24
+      },
+      "70:target-row-25@nt:Stab": {
+        "reason": "The linked passage introduces this row: Permutation group on three letters; cube root of unity; flux pairs of definite charge",
+        "row": 25
+      },
+      "70:target-row-26@nt:alg": {
+        "reason": "The linked passage introduces this row: Square lattice; group of order two; local operator; density matrix; vertices; a vertex or a face",
+        "row": 26
+      },
+      "70:target-row-27@nt:box": {
+        "reason": "The linked passage introduces this row: Sizes of boxes and their constraints; base vertex, boundary vertices and their indices",
+        "row": 27
+      },
+      "70:target-row-28@nt:collar": {
+        "reason": "The linked passage introduces this row: Radial edges of a flap; values on edges; gauge functions of the proofs; a second holonomy; group elements; gauge transformation at one vertex",
+        "row": 28
+      },
+      "70:target-row-29@nt:QL": {
+        "reason": "The linked passage introduces this row: Boundary representation and its level sets; configurations on the collar; charge projection for the class  C  and representation   pi ",
+        "row": 29
+      },
+      "70:target-row-2@nt:Q": {
+        "reason": "The linked passage introduces this row: Charge: conjugacy class and irreducible representation; chosen element; centralizers; character; irreducible representations of the double",
+        "row": 2
+      },
+      "70:target-row-30@nt:Pi": {
+        "reason": "The linked passage introduces this row: Objects of the larger box; boundary symmetries of the two boxes; a radial edge and its end; a boundary edge; the collar data of trivial holonomy",
+        "row": 30
+      },
+      "70:target-row-31@nt:site": {
+        "reason": "The linked passage introduces this row: Charge projections allowed by a set of violations; gauge functions off the site",
+        "row": 31
+      },
+      "70:target-row-32@nt:KQ": {
+        "reason": "The linked passage introduces this row: Defect of the energy; violations in the larger box; component functionals; spectral projections; the parts of a convex combination",
+        "row": 32
+      },
+      "70:target-row-33@nt:hy": {
+        "reason": "The linked passage introduces this row: Intermediate boxes; their edges and outer vertices; projection away from the site; transports; configurations; sums of matrix entries; site operators; charge projection of the larger box",
+        "row": 33
+      },
+      "70:target-row-34@nt:KQs": {
+        "reason": "The linked passage introduces this row: Internal space and its matrices; a density matrix; the representation of a state, with its cyclic vector; constraints and charge of the box of size  m ",
+        "row": 34
+      },
+      "70:target-row-35@nt:orbit": {
+        "reason": "The linked passage introduces this row: Centralizer and conjugator for the total flux; gauge functions of the box; reference edge",
+        "row": 35
+      },
+      "70:target-row-36@nt:Stab": {
+        "reason": "The linked passage introduces this row: Second character of the three-cycle centralizer; trivial representation",
+        "row": 36
+      },
+      "70:target-row-37@nt:open": {
+        "reason": "The linked passage introduces this row: Couplings of vertex and face terms; a Hopf algebra; the cubic lattice",
+        "row": 37
+      },
+      "70:target-row-5@nt:pQ": {
+        "reason": "The linked passage introduces this row: Representation of charge  Q ; number of violations in it; weights; density matrices; trace",
+        "row": 5
+      },
+      "70:x^{-1}": {
+        "reason": "Listed in the table row for: Restriction of   lambda  to a loop; transports inside and outside the box; loop holonomy; conjugating element",
+        "row": 19
+      }
+    },
+    "source": "c8527734ea3d584b29ed1004e53b839924b81449325df3327a7bf746a4bd08c5"
+  },
+  "source": "c8527734ea3d584b29ed1004e53b839924b81449325df3327a7bf746a4bd08c5",
+  "version": "1.0"
+}
