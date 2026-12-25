@@ -1,5 +1,7 @@
 # Ground states of Kitaev's quantum double models for every finite group
 
+Zenodo: [doi:10.5281/zenodo.25608422](https://doi.org/10.5281/zenodo.25608422) (all versions).
+
 Yitzchak Shmalo
 
 ## Abstract
