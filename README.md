@@ -10,7 +10,7 @@ We determine all infinite-volume ground states of Kitaev's quantum double model 
 
 ## Files
 
-- `main.pdf`, `main.tex`: the paper and its source.
+- [`main.pdf`](main.pdf), `main.tex`: the paper and its source.
 - `checks/check_s3.py`: finite checks of Lemmas 3.1, 4.1, 4.2, 5.1 and 7.1 for G = S3 on small cell complexes. The proofs do not use it.
 
 ## Running the check
